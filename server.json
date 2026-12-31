@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/probeguard-x402",
+  "description": "Audit AI coding CLI & IDE opt-out bypasses (Codex, Claude Code, Cursor) via MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/probeguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://probeguard.psyverse.fun/mcp"
+    }
+  ]
+}

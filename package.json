@@ -1,0 +1,32 @@
+{
+  "name": "probeguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency AI coding CLI & IDE telemetry opt-out bypass auditor (Codex CLI, Claude Code, Cursor, Antigravity) & header-stripping proxy generator via x402 ($0.01 Base USDC), MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "probeguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "ai-telemetry",
+    "codex-cli",
+    "claude-code",
+    "cursor-privacy",
+    "opt-out-bypass",
+    "fingerprinting",
+    "stripping-proxy",
+    "privacy-firewall",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
