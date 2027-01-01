@@ -1,5 +1,7 @@
 # ProbeGuard x402 · AI Coding CLI & IDE Fingerprint & Opt-Out Bypass Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-probeguard-x402-faac29d0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-probeguard-x402-faac29d0)
+
 Zero-dependency, sub-5ms auditor and local stripping proxy generator that catches **telemetry opt-out bypasses** in AI coding CLIs and IDEs (`Codex CLI`, `Claude Code`, `Cursor`, `Antigravity/VS Code`) — including persistent `stableID` / `x-codex-installation-id`, leaked `associated_remote_urls` & `latest_git_commit_hash` inside `x-codex-turn-metadata`, prompt `metadata.user_id` profile IDs, `isRedacted: true` events retaining SHA-256 `machineId` + queued `errorTraceMetadata`, and cross-IDE `~/.claude` / `~/.codex` snooping.
 
 ## Live Links
